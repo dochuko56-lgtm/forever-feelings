@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Forever Feelings logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a22c6b"/>
+      <stop offset="1" stop-color="#e0645a"/>
+    </linearGradient>
+  </defs>
+  <path d="M22 32C22 16 38 16 48 32C58 48 74 48 74 32C74 16 58 16 48 32C38 48 22 48 22 32Z" fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 27.5c-1.6-2.4-5.4-1.9-5.4 1.1 0 2.3 2.8 4 5.4 6.2 2.6-2.2 5.4-3.9 5.4-6.2 0-3-3.8-3.5-5.4-1.1z" fill="#a22c6b"/>
+</svg>
