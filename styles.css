@@ -396,3 +396,14 @@ h3 {
   }
 
 }
+@media (max-width: 600px) {
+  .article-head .narrow {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .article-head h1 {
+    font-size: 25px !important;
+    line-height: 1.4;
+  }
+}
