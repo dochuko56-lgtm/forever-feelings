@@ -325,3 +325,54 @@ h3 {
   }
 
 }
+/* =================================
+   FOREVER FEELINGS - MOBILE ARTICLE SPACING
+================================= */
+
+@media (max-width: 600px) {
+
+  /* Give article pages breathing room */
+  .narrow {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  /* Reduce article title size slightly */
+  .article-head h1 {
+    font-size: 29px;
+    line-height: 1.3;
+  }
+
+  /* Improve article heading spacing */
+  .article-body h2 {
+    font-size: 23px;
+    line-height: 1.4;
+  }
+
+  /* Comfortable paragraph reading */
+  .article-body p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  /* Make article callouts fit neatly */
+  .callout {
+    padding: 18px;
+    margin: 28px 0;
+  }
+
+  /* Reduce CTA size */
+  .cta {
+    padding: 24px 20px;
+    border-radius: 18px;
+    margin: 32px 0;
+  }
+
+  /* Give article header more breathing room */
+  .article-head {
+    padding: 38px 0 12px;
+  }
+
+}
